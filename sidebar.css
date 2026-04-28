@@ -1,0 +1,15 @@
+
+
+/* 修改侧边栏背景 - 使用渐变色 */
+[data-testid="stSidebar"] {
+    background: linear-gradient(135deg, #1a1a1a 0%, #d4af37 100%);
+}
+
+/* 确保侧边栏内容可读 */
+[data-testid="stSidebar"] * {
+    color: white;
+
+
+}
+
+
